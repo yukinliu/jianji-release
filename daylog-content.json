@@ -110,9 +110,9 @@
     "圣人不积，既以为人己愈有，既以与人己愈多。——《道德经·第八十一章》"
   ],
   "release": {
-    "version": "1.0.0",
-    "publishedAt": "2026-12-13",
-    "notes": "新增食味、小日常和行动体验。用主题气泡整理行动，在时光回看每一天，在历程查看一段时间的投入、心情和所思。",
+    "version": "1.0.1",
+    "publishedAt": "2026-12-14",
+    "notes": "历程支持并排书写备忘和本月寄语，按年整理寄语。优化主题气泡、区间概览与时光日期选择。",
     "downloadPageUrl": "https://my.feishu.cn/docx/Vy6cd8dfXoBGe6xddFmc1aPxngG"
   }
 }
