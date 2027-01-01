@@ -20,14 +20,15 @@
   "recommendation": {
     "eyebrow": "分享见己",
     "title": "分享给朋友，一起记录、探索与成长",
-    "text": "最近在用【见己】安静地记录生活。留下自己的感受、想法和真实发生的事，在这个过程中更好地觉察和理解自己。推荐给你试试看。",
-    "copyButtonLabel": "复制推荐语"
+    "text": "如果今天只留下一句话，你想记住什么？\n\n想把「见己」分享给你。散步时突然想通的事，朋友说过的一句暖心话，或是今天有点说不清的心情，都可以随手记下来。\n\n不用每天打卡。过段时间再翻翻，也许会发现，原来让自己开心的，常常是这些小事。\n\n微信小程序 #小程序://见己/正念生活/7IuyX9aldHsaL3e\n电脑端 https://my.feishu.cn/docx/N2OTdIIYoo6aTZx98TAcJavmnte?from=from_copylink",
+    "copyButtonLabel": "复制分享文案"
   },
   "links": {
     "productGuideLabel": "使用指南",
     "productGuideUrl": "https://my.feishu.cn/docx/DSVodGbRto9IaVxq999cpry2nff",
-    "feedbackLabel": "反馈与建议",
-    "feedbackUrl": "https://my.feishu.cn/docx/N2OTdIIYoo6aTZx98TAcJavmnte",
+    "feedbackLabel": "反馈",
+    "extensionUrl": "https://my.feishu.cn/docx/R4z4dUoV8oLnDcxAQ5bcg0nBnsc?from=from_copylink",
+    "feedbackUrl": "https://my.feishu.cn/docx/N2OTdIIYoo6aTZx98TAcJavmnte?from=from_copylink",
     "updateDownloadUrl": "https://my.feishu.cn/docx/Vy6cd8dfXoBGe6xddFmc1aPxngG"
   },
   "products": [],
@@ -110,9 +111,8 @@
     "圣人不积，既以为人己愈有，既以与人己愈多。——《道德经·第八十一章》"
   ],
   "release": {
-    "version": "1.2.1",
-    "notes": "新增首次使用导引。侧栏单列「拓展」，「说明、反馈、联系」轮换显示。分享见己时可一并复制微信小程序和电脑端链接。记录与历程统一显示时间占比，空心点标出未记录时长的主题。优化 Mac 听写续写与换行。",
-    "downloadPageUrl": "https://my.feishu.cn/docx/Vy6cd8dfXoBGe6xddFmc1aPxngG",
-    "publishedAt": "2026-12-31"
+    "version": "1.2.2",
+    "notes": "在全部、进行中、待计划、已完成和暂停中，可以分别拖动主题气泡，按自己的习惯排列。拖到边缘可滚动，恢复布局后可撤销。侧栏「反馈」固定显示，「冥想」图标随柔光缓缓起伏。",
+    "downloadPageUrl": "https://my.feishu.cn/docx/Vy6cd8dfXoBGe6xddFmc1aPxngG"
   }
 }
